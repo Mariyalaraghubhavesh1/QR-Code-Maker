@@ -1,16 +1,35 @@
 # QR Code Maker
 
-Customizable QR code generator for text and URLs with PNG export.
+Create downloadable QR-code images from text, URLs, email addresses or other short content.
 
-## Install
+## Features
+- Generate QR codes from user-provided text
+- Download crisp PNG output
+- Adjust error correction and image size through the Python module
+- Input validation and automated tests
+
+## Run locally
 ```bash
 python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
 ## Tests
-Run `pytest -q`. Add genuine app screenshots to `screenshots/` after running locally. This repository includes GitHub Actions CI and a Render Blueprint. For Render use build command `pip install -r requirements.txt` and start command `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT`. Use sample data and review outputs before relying on them.
+```bash
+pytest -q
+```
+
+## Screenshots
+Add genuine screenshots from your running app to `screenshots/`.
+
+## Deployment
+A Render Blueprint is included; review it and authorize deployment in your Render account before publishing.
+
+## Stack
+Python · Streamlit · qrcode · Pillow · pytest
 
 ## License
 MIT

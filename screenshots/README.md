@@ -1,0 +1,1 @@
+Add genuine screenshots captured from the running app here. Suggested: text input, generated QR code, and PNG download.
